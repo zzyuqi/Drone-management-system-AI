@@ -1,0 +1,35 @@
+# API Keys and Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Database
+*.db
+*.db-journal
+*.sqlite
+
+# Data files (optional - uncomment if you want to exclude sample data)
+# 数据/*.xls
+# 数据/sql2/*.sql
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
